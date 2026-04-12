@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kỷ vật lưu niệm - Saigon Pet</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Outfit', sans-serif; background: #FDFBF7; margin: 0; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 60px 24px; }
+        h1 { font-family: 'Playfair Display', serif; text-align: center; font-size: 3rem; margin-bottom: 20px; }
+        .subtitle { text-align: center; color: #666; margin-bottom: 60px; }
+        .product-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 40px; }
+        .product-card { background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.05); transition: 0.3s; }
+        .product-card:hover { transform: translateY(-10px); }
+        .product-img { height: 300px; background: #EEE; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+        .product-img img { width: 100%; height: 100%; object-fit: cover; }
+        .product-info { padding: 30px; text-align: center; }
+        .product-info h3 { font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 10px; }
+        .product-price { color: #C5A059; font-weight: 700; font-size: 1.2rem; }
+        .btn-order { display: inline-block; margin-top: 20px; padding: 10px 25px; background: #4A6741; color: white; text-decoration: none; border-radius: 50px; font-weight: 600; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Kỷ vật yêu thương</h1>
+        <p class="subtitle">Lưu giữ một phần hình bóng của bé mãi mãi bên cạnh bạn.</p>
+        
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="product-img"><img src="pet_memorial_souvenirs_1775991246889.png" loading="lazy"></div>
+                <div class="product-info">
+                    <h3>Bình tro gốm thủ công</h3>
+                    <p style="color: #888; font-size: 0.9rem; margin-bottom: 15px;">Chế tác tinh xảo, tối giản và sang trọng.</p>
+                    <div class="product-price">850.000đ</div>
+                    <a href="index.html#booking" class="btn-order">Đặt làm ngay</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-img"><img src="https://images.unsplash.com/photo-1611080626919-7cf5a9caab53?auto=format&fit=crop&w=500&q=80" loading="lazy"></div>
+                <div class="product-info">
+                    <h3>Trang sức tro cốt (Mặt dây chuyền)</h3>
+                    <p style="color: #888; font-size: 0.9rem; margin-bottom: 15px;">Mang bé đi cùng bạn trong mỗi nhịp đập trái tim.</p>
+                    <div class="product-price">1.200.000đ</div>
+                    <a href="index.html#booking" class="btn-order">Đặt làm ngay</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-img"><img src="https://images.unsplash.com/photo-1590483734724-3881744a6096?auto=format&fit=crop&w=500&q=80" loading="lazy"></div>
+                <div class="product-info">
+                    <h3>Tranh ký họa gỗ</h3>
+                    <p style="color: #888; font-size: 0.9rem; margin-bottom: 15px;">Khắc họa chân thực nụ cười của bé trên gỗ sồi.</p>
+                    <div class="product-price">450.000đ</div>
+                    <a href="index.html#booking" class="btn-order">Đặt làm ngay</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

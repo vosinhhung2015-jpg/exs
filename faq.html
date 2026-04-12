@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu hỏi thường gặp - Saigon Pet</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #4A6741;
+            --secondary: #C5A059;
+            --bg-light: #FDFBF7;
+            --text-dark: #2C3333;
+            --white: #FFFFFF;
+            --font-main: 'Outfit', sans-serif;
+            --font-serif: 'Playfair Display', serif;
+        }
+        body { font-family: var(--font-main); background: var(--bg-light); color: var(--text-dark); line-height: 1.7; margin: 0; }
+        .container { max-width: 800px; margin: 0 auto; padding: 80px 24px; }
+        h1 { font-family: var(--font-serif); text-align: center; font-size: 3rem; margin-bottom: 50px; }
+        .faq-item { background: white; border-radius: 15px; margin-bottom: 15px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.02); }
+        .faq-question { padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-weight: 600; transition: 0.3s; }
+        .faq-question:hover { background: #F9F9F9; color: var(--primary); }
+        .faq-answer { padding: 0 25px; max-height: 0; overflow: hidden; transition: all 0.3s ease-out; color: #666; }
+        .faq-item.active .faq-answer { padding: 0 25px 25px; max-height: 400px; }
+        .faq-item.active .faq-question { color: var(--primary); font-weight: 700; }
+        .faq-question i { transition: 0.3s; }
+        .faq-item.active .faq-question i { transform: rotate(180deg); }
+        .breadcrumb { text-align: center; margin-bottom: 20px; font-size: 0.9rem; }
+        .breadcrumb a { color: var(--primary); text-decoration: none; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="breadcrumb"><a href="index.html">Trang chủ</a> / FAQ</div>
+        <h1>Câu hỏi thường gặp</h1>
+
+        <div class="faq-list">
+            <div class="faq-item">
+                <div class="faq-question">Thủy táng có phải là hỏa táng không? <i class="fas fa-chevron-down"></i></div>
+                <div class="faq-answer">
+                    Không hẳn. Hỏa táng sử dụng lửa và nhiệt độ cao, trong khi thủy táng sử dụng nước và kiềm để đẩy nhanh quá trình phân hủy tự nhiên. Đây là quy trình nhẹ nhàng hơn và thân thiện với môi trường hơn.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Làm sao tôi biết chắc chắn tro cốt là của bé nhà tôi? <i class="fas fa-chevron-down"></i></div>
+                <div class="faq-answer">
+                    Đối với gói Thủy táng Riêng, mỗi bé được đặt trong một khoang chứa riêng biệt với mã định danh duy nhất. Quy trình được giám sát nghiêm ngặt và chúng tôi có thể cung cấp hình ảnh/video xác nhận nếu gia đình yêu cầu.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Thời gian thực hiện quy trình mất bao lâu? <i class="fas fa-chevron-down"></i></div>
+                <div class="faq-answer">
+                    Quá trình thủy táng diễn ra trong khoảng 18 - 24 tiếng. Sau đó tro cốt cần được sấy khô và mịn hóa. Thông thường, gia đình sẽ nhận lại tro cốt sau 1-2 ngày kể từ lúc đón bé.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Saigon Pet có đón bé vào ban đêm không? <i class="fas fa-chevron-down"></i></div>
+                <div class="faq-answer">
+                    Có, chúng tôi phục vụ 24/7, kể cả ngày lễ và chủ nhật. Chỉ cần gọi hotline 0966.470.742, đội ngũ sẽ có mặt sau 30-60 phút để hỗ trợ gia đình.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Chi phí thủy táng đã bao gồm lọ tro chưa? <i class="fas fa-chevron-down"></i></div>
+                <div class="faq-answer">
+                    Có, tất cả các gói thủy táng riêng đều đã bao gồm lọ tro tiêu chuẩn và nhãn tên. Nếu gia đình muốn chọn các loại lọ tro gốm thủ công cao cấp hoặc trang sức kỉ niệm, có thể chọn thêm trong danh mục phụ kiện.
+                </div>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 50px;">
+            <p>Bạn còn thắc mắc khác?</p>
+            <a href="tel:0966470742" style="color: var(--primary); font-weight: 700; font-size: 1.2rem;">Gọi ngay: 0966.470.742</a>
+        </div>
+    </div>
+
+    <script>
+        document.querySelectorAll('.faq-question').forEach(item => {
+            item.addEventListener('click', () => {
+                const parent = item.parentElement;
+                parent.classList.toggle('active');
+            });
+        });
+    </script>
+</body>
+</html>

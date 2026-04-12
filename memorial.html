@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Góc Tưởng Niệm - Saigon Pet</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #4A6741;
+            --secondary: #C5A059;
+            --bg-light: #FDFBF7;
+            --text-dark: #2C3333;
+            --white: #FFFFFF;
+            --font-main: 'Outfit', sans-serif;
+            --font-serif: 'Playfair Display', serif;
+        }
+        body { font-family: var(--font-main); background: var(--bg-light); color: var(--text-dark); margin: 0; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+        .hero-memorial { background: #E8EADF; padding: 80px 0; text-align: center; }
+        .upload-section { background: white; padding: 60px; border-radius: 40px; margin: -50px auto 60px; max-width: 800px; box-shadow: 0 20px 40px rgba(0,0,0,0.05); position: relative; z-index: 10; }
+        .memorial-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 30px; margin-bottom: 80px; }
+        .memorial-card { background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 20px rgba(0,0,0,0.05); transition: 0.3s; }
+        .memorial-card:hover { transform: translateY(-5px); }
+        .memorial-card img { width: 100%; height: 250px; object-fit: cover; }
+        .memorial-content { padding: 25px; text-align: center; }
+        .memorial-content h3 { font-family: var(--font-serif); margin-bottom: 5px; color: var(--primary); }
+        .memorial-date { font-size: 0.8rem; color: var(--secondary); font-weight: 700; margin-bottom: 15px; display: block; }
+        .memorial-msg { font-style: italic; color: #666; font-size: 0.95rem; }
+        .form-group { margin-bottom: 20px; text-align: left; }
+        .form-group label { display: block; margin-bottom: 8px; font-weight: 600; }
+        .form-group input, .form-group textarea { width: 100%; padding: 12px; border: 1px solid #EEE; border-radius: 10px; outline: none; font-family: inherit; }
+        .btn { padding: 14px 28px; border-radius: 50px; font-weight: 600; cursor: pointer; border: none; transition: 0.3s; }
+        .btn-primary { background: var(--primary); color: white; }
+    </style>
+</head>
+<body>
+    <div class="hero-memorial">
+        <div class="container">
+            <h1 style="font-family: var(--font-serif); font-size: 3rem; margin-bottom: 20px;">Góc Tưởng Niệm</h1>
+            <p style="max-width: 600px; margin: 0 auto; color: #666;">Dành một lời tri ân, một đóa hoa lòng cho người bạn nhỏ đã đi xa. Tình yêu là thứ duy nhất còn mãi.</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="upload-section" data-aos="fade-up">
+            <h2 style="font-family: var(--font-serif); text-align: center; margin-bottom: 30px;">Gửi lời nhắn cho bé</h2>
+            <form id="memorialForm">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                    <div class="form-group">
+                        <label>Tên của bé</label>
+                        <input type="text" id="petName" placeholder="Ví dụ: Bé Lu, Mimi..." required>
+                    </div>
+                    <div class="form-group">
+                        <label>Năm sinh - Năm mất</label>
+                        <input type="text" id="petYears" placeholder="Ví dụ: 2015 - 2024" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Ảnh của bé</label>
+                    <input type="file" id="petPhoto" accept="image/*" required>
+                </div>
+                <div class="form-group">
+                    <label>Lời nhắn gửi</label>
+                    <textarea id="petMsg" rows="4" placeholder="Viết vài dòng yêu thương cho bé..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Đăng lời tưởng niệm</button>
+            </form>
+        </div>
+
+        <div class="memorial-grid" id="memorialGrid">
+            <!-- Existing Cards -->
+            <div class="memorial-card">
+                <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=400&q=80">
+                <div class="memorial-content">
+                    <h3>Chú chó Lu</h3>
+                    <span class="memorial-date">2012 - 2024</span>
+                    <p class="memorial-msg">"Cảm ơn Lu vì đã là cả thanh xuân của gia đình mình."</p>
+                </div>
+            </div>
+            <div class="memorial-card">
+                <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=400&q=80">
+                <div class="memorial-content">
+                    <h3>Mimi</h3>
+                    <span class="memorial-date">2018 - 2024</span>
+                    <p class="memorial-msg">"Ngủ ngon nhé mèo nhỏ của ba mẹ."</p>
+                </div>
+            </div>
+            <div class="memorial-card">
+                <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=400&q=80">
+                <div class="memorial-content">
+                    <h3>Bé Bông</h3>
+                    <span class="memorial-date">2015 - 2024</span>
+                    <p class="memorial-msg">"Thiên thần nhỏ, nụ cười của con vẫn luôn ở lại đây."</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer style="padding: 60px 0; background: #1A2421; color: white; text-align: center;">
+        <p>&copy; 2024 Saigon Pet - Luôn đồng hành cùng bạn.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+        
+        document.getElementById('memorialForm').onsubmit = function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('petName').value;
+            const years = document.getElementById('petYears').value;
+            const msg = document.getElementById('petMsg').value;
+            const photoInput = document.getElementById('petPhoto');
+            
+            if (photoInput.files && photoInput.files[0]) {
+                const reader = new FileReader();
+                reader.onload = function(event) {
+                    const newCard = document.createElement('div');
+                    newCard.className = 'memorial-card';
+                    newCard.setAttribute('data-aos', 'zoom-in');
+                    newCard.innerHTML = `
+                        <img src="${event.target.result}">
+                        <div class="memorial-content">
+                            <h3>${name}</h3>
+                            <span class="memorial-date">${years}</span>
+                            <p class="memorial-msg">"${msg}"</p>
+                        </div>
+                    `;
+                    const grid = document.getElementById('memorialGrid');
+                    grid.insertBefore(newCard, grid.firstChild);
+                    
+                    // Reset form and scroll
+                    document.getElementById('memorialForm').reset();
+                    alert('Lời tưởng niệm đã được đăng thành công!');
+                };
+                reader.readAsDataURL(photoInput.files[0]);
+            }
+        };
+    </script>
+</body>
+</html>

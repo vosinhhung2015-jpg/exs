@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Về chúng tôi - Saigon Pet</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #4A6741;
+            --primary-dark: #2D3E27;
+            --secondary: #C5A059;
+            --bg-light: #FDFBF7;
+            --text-dark: #2C3333;
+            --white: #FFFFFF;
+            --font-main: 'Outfit', sans-serif;
+            --font-serif: 'Playfair Display', serif;
+        }
+        body { font-family: var(--font-main); background: var(--bg-light); color: var(--text-dark); margin: 0; }
+        .container { max-width: 1000px; margin: 0 auto; padding: 0 24px; }
+        .hero-about { padding: 100px 0; text-align: center; background: #fff; }
+        .vision-mission { padding: 80px 0; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+        .box { background: white; padding: 40px; border-radius: 30px; box-shadow: 0 10px 30px rgba(0,0,0,0.03); }
+        .box h3 { font-family: var(--font-serif); font-size: 1.8rem; color: var(--primary); margin-bottom: 20px; }
+        .values { padding: 80px 0; background: var(--primary-dark); color: white; text-align: center; }
+        .value-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin-top: 50px; }
+        .value-item i { font-size: 2.5rem; color: var(--secondary); margin-bottom: 20px; }
+        .btn { padding: 14px 28px; border-radius: 50px; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-block; margin-top: 20px; }
+        .btn-primary { background: var(--primary); color: white; }
+    </style>
+</head>
+<body>
+    <section class="hero-about" data-aos="fade-down">
+        <div class="container">
+            <h1 style="font-family: var(--font-serif); font-size: 3.5rem; margin-bottom: 20px;">Câu chuyện của chúng tôi</h1>
+            <p style="font-size: 1.2rem; color: #666; max-width: 700px; margin: 0 auto;">Saigon Pet ra đời từ tình yêu vô điều kiện dành cho những người bạn bốn chân, với mong muốn mang đến một hành trình cuối cùng trọn vẹn và tĩnh lặng nhất.</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="vision-mission">
+            <div class="box" data-aos="fade-right">
+                <h3>Sứ mệnh</h3>
+                <p>Chúng tôi không chỉ cung cấp dịch vụ thủy táng, mà còn là người đồng hành sẻ chia nỗi đau cùng gia đình. Sứ mệnh của Saigon Pet là chuẩn hóa dịch vụ tang lễ thú cưng tại Việt Nam theo hướng nhân văn và bền vững.</p>
+            </div>
+            <div class="box" data-aos="fade-left">
+                <h3>Tầm nhìn</h3>
+                <p>Trở thành đơn vị tiên phong và tin cậy nhất trong lĩnh vực thủy táng thú cưng, lan tỏa thông điệp bảo vệ môi trường và tôn trọng sự sống trong mọi hình hài.</p>
+            </div>
+        </div>
+    </div>
+
+    <section class="values">
+        <div class="container">
+            <h2 style="font-family: var(--font-serif); font-size: 2.5rem;">Giá trị cốt lõi</h2>
+            <div class="value-grid">
+                <div class="value-item" data-aos="zoom-in" data-aos-delay="100">
+                    <i class="fas fa-heart"></i>
+                    <h4>Tận tâm</h4>
+                    <p style="opacity: 0.8; font-size: 0.9rem;">Chăm sóc bé như chính người thân của mình.</p>
+                </div>
+                <div class="value-item" data-aos="zoom-in" data-aos-delay="200">
+                    <i class="fas fa-leaf"></i>
+                    <h4>Nhân văn</h4>
+                    <p style="opacity: 0.8; font-size: 0.9rem;">Công nghệ xanh, không lửa, không khói.</p>
+                </div>
+                <div class="value-item" data-aos="zoom-in" data-aos-delay="300">
+                    <i class="fas fa-shield-alt"></i>
+                    <h4>Minh bạch</h4>
+                    <p style="opacity: 0.8; font-size: 0.9rem;">Quy trình rõ ràng, chi phí công tâm.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding: 100px 0; text-align: center;">
+        <div class="container" data-aos="fade-up">
+            <h2 style="font-family: var(--font-serif); font-size: 2.5rem; margin-bottom: 30px;">Hành trình cuối, trọn tình thương</h2>
+            <p style="max-width: 600px; margin: 0 auto; color: #666;">Hãy để chúng tôi giúp bạn lưu giữ những kỷ niệm đẹp nhất về bé.</p>
+            <a href="index.html#booking" class="btn btn-primary">Liên hệ với chúng tôi</a>
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>AOS.init();</script>
+</body>
+</html>

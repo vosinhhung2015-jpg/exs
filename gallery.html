@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thư viện hình ảnh - Saigon Pet</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Outfit', sans-serif; background: #FDFBF7; margin: 0; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 60px 24px; }
+        h1 { font-family: 'Playfair Display', serif; text-align: center; font-size: 3rem; margin-bottom: 50px; }
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+        .gallery-item { border-radius: 15px; overflow: hidden; height: 300px; cursor: pointer; position: relative; }
+        .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: 0.5s; }
+        .gallery-item:hover img { transform: scale(1.1); }
+        .overlay { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(74, 103, 65, 0.4); opacity: 0; transition: 0.3s; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem; }
+        .gallery-item:hover .overlay { opacity: 1; }
+        .btn-home { display: block; width: fit-content; margin: 40px auto; padding: 12px 30px; background: #4A6741; color: white; text-decoration: none; border-radius: 50px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="btn-home"><i class="fas fa-arrow-left"></i> Về Trang chủ</a>
+        <h1>Thư viện hình ảnh</h1>
+        <div class="gallery-grid">
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1548191265-cc70d3d45ba1?auto=format&fit=crop&w=500&q=80" loading="lazy"><div class="overlay"><i class="fas fa-search-plus"></i></div></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1581888227599-779811939961?auto=format&fit=crop&w=500&q=80" loading="lazy"><div class="overlay"><i class="fas fa-search-plus"></i></div></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1591768793355-74d7cbad6164?auto=format&fit=crop&w=500&q=80" loading="lazy"><div class="overlay"><i class="fas fa-search-plus"></i></div></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=500&q=80" loading="lazy"><div class="overlay"><i class="fas fa-search-plus"></i></div></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1544568100-847a948585b9?auto=format&fit=crop&w=500&q=80" loading="lazy"><div class="overlay"><i class="fas fa-search-plus"></i></div></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?auto=format&fit=crop&w=500&q=80" loading="lazy"><div class="overlay"><i class="fas fa-search-plus"></i></div></div>
+        </div>
+    </div>
+</body>
+</html>
